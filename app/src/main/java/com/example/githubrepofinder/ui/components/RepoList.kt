@@ -10,7 +10,8 @@ import com.example.githubrepofinder.ui.Repository
 fun RepoList(modifier: Modifier = Modifier, repos : List<Repository>) {
     LazyColumn {
         items(repos) {
-
+            item ->
+            RepoCard(repo = item)
         }
     }
 }
